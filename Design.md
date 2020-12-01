@@ -7,4 +7,4 @@ https://fonts.google.com/specimen/Lobster?category=Sans+Serif,Display,Monospace&
 Home page reference:
 ![](https://res.cloudinary.com/dojmo7vcc/image/upload/v1602492327/joe/home-page_juxdnc.jpg)
 
-** [Desing reference - video tutorial by Hi-Bob](https://www.youtube.com/watch?v=nFzouUUDRf4) **
+** [Design reference - video tutorial by Hi-Bob](https://www.youtube.com/watch?v=nFzouUUDRf4) **
