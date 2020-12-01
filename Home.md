@@ -3,7 +3,7 @@
 # Welcome to the hi-joe wiki!
 
 
-** [ Design Docs ](https://github.com/DavidMarom/hi-joe/wiki) **
+** [ Design Docs ](https://github.com/DavidMarom/hi-joe/wiki/Design) **
 
 ** [Join our slack channel](https://join.slack.com/t/newworkspace-ag21728/shared_invite/zt-i4u41yqb-oL39RgrztVrLhjyRJXI1eQ) **
 
