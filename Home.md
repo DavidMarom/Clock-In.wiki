@@ -1,1 +1,1 @@
-The specification documents moved here: [https://hi-joe.atlassian.net/wiki/spaces/HIJOE/pages/327681/Index](https://hi-joe.atlassian.net/wiki/spaces/HIJOE/pages/327681/Index)
+-
